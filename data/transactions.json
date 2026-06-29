@@ -1,0 +1,58 @@
+[
+    {
+        "transaction_id": 1,
+        "book_id": 10,
+        "borrower": "Dinda",
+        "borrow_date": "31-05-2026 00:19:48",
+        "status": "RETURNED"
+    },
+    {
+        "transaction_id": 2,
+        "book_id": 18,
+        "borrower": "Cahya",
+        "borrow_date": "25-06-2026 00:19:48",
+        "status": "RETURNED"
+    },
+    {
+        "transaction_id": 3,
+        "book_id": 18,
+        "borrower": "Salsa",
+        "borrow_date": "18-06-2026 00:19:48",
+        "status": "RETURNED"
+    },
+    {
+        "transaction_id": 4,
+        "book_id": 2,
+        "borrower": "Salsa",
+        "borrow_date": "26-06-2026 00:19:48",
+        "status": "BORROWED"
+    },
+    {
+        "transaction_id": 5,
+        "book_id": 7,
+        "borrower": "Intan",
+        "borrow_date": "22-06-2026 00:19:48",
+        "status": "BORROWED"
+    },
+    {
+        "transaction_id": 6,
+        "book_id": 9,
+        "borrower": "Raka",
+        "borrow_date": "10-06-2026 00:19:48",
+        "status": "RETURNED"
+    },
+    {
+        "transaction_id": 7,
+        "book_id": 1,
+        "borrower": "Bagas",
+        "borrow_date": "11-06-2026 00:19:48",
+        "status": "BORROWED"
+    },
+    {
+        "transaction_id": 8,
+        "book_id": 17,
+        "borrower": "Bagas",
+        "borrow_date": "08-06-2026 00:19:48",
+        "status": "RETURNED"
+    }
+]

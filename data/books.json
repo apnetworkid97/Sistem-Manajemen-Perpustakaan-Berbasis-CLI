@@ -1,0 +1,162 @@
+[
+    {
+        "book_id": 1,
+        "title": "Python Dasar",
+        "author": "Andi Pratama",
+        "category": "Database",
+        "year": 2019,
+        "stock": 6
+    },
+    {
+        "book_id": 2,
+        "title": "Struktur Data",
+        "author": "Eko Nugroho",
+        "category": "Pemrograman",
+        "year": 2018,
+        "stock": 6
+    },
+    {
+        "book_id": 3,
+        "title": "Algoritma Pemrograman",
+        "author": "Fajar Hidayat",
+        "category": "Database",
+        "year": 2018,
+        "stock": 3
+    },
+    {
+        "book_id": 4,
+        "title": "Basis Data",
+        "author": "Citra Lestari",
+        "category": "Database",
+        "year": 2026,
+        "stock": 6
+    },
+    {
+        "book_id": 5,
+        "title": "Jaringan Komputer",
+        "author": "Dewi Anggraini",
+        "category": "Informatika",
+        "year": 2018,
+        "stock": 7
+    },
+    {
+        "book_id": 6,
+        "title": "Pemrograman Web",
+        "author": "Budi Santoso",
+        "category": "Keamanan",
+        "year": 2024,
+        "stock": 2
+    },
+    {
+        "book_id": 7,
+        "title": "Kecerdasan Buatan",
+        "author": "Andi Pratama",
+        "category": "Database",
+        "year": 2025,
+        "stock": 1
+    },
+    {
+        "book_id": 8,
+        "title": "Sistem Operasi",
+        "author": "Andi Pratama",
+        "category": "Pemrograman",
+        "year": 2020,
+        "stock": 3
+    },
+    {
+        "book_id": 9,
+        "title": "Analisis Sistem",
+        "author": "Andi Pratama",
+        "category": "Database",
+        "year": 2024,
+        "stock": 8
+    },
+    {
+        "book_id": 10,
+        "title": "Keamanan Informasi",
+        "author": "Eko Nugroho",
+        "category": "Jaringan",
+        "year": 2018,
+        "stock": 5
+    },
+    {
+        "book_id": 11,
+        "title": "Matematika Diskrit",
+        "author": "Fajar Hidayat",
+        "category": "Keamanan",
+        "year": 2025,
+        "stock": 4
+    },
+    {
+        "book_id": 12,
+        "title": "Pemrograman Berorientasi Objek",
+        "author": "Fajar Hidayat",
+        "category": "Pemrograman",
+        "year": 2024,
+        "stock": 7
+    },
+    {
+        "book_id": 13,
+        "title": "Rekayasa Perangkat Lunak",
+        "author": "Hana Safitri",
+        "category": "Keamanan",
+        "year": 2024,
+        "stock": 6
+    },
+    {
+        "book_id": 14,
+        "title": "Data Mining",
+        "author": "Andi Pratama",
+        "category": "Matematika",
+        "year": 2020,
+        "stock": 2
+    },
+    {
+        "book_id": 15,
+        "title": "Cloud Computing",
+        "author": "Hana Safitri",
+        "category": "Matematika",
+        "year": 2022,
+        "stock": 3
+    },
+    {
+        "book_id": 16,
+        "title": "Python Dasar Jilid 16",
+        "author": "Fajar Hidayat",
+        "category": "Database",
+        "year": 2026,
+        "stock": 7
+    },
+    {
+        "book_id": 17,
+        "title": "Struktur Data Jilid 17",
+        "author": "Budi Santoso",
+        "category": "Matematika",
+        "year": 2025,
+        "stock": 7
+    },
+    {
+        "book_id": 18,
+        "title": "Algoritma Pemrograman Jilid 18",
+        "author": "Fajar Hidayat",
+        "category": "Pemrograman",
+        "year": 2021,
+        "stock": 2
+    },
+    {
+        "book_id": 19,
+        "title": "Basis Data Jilid 19",
+        "author": "Fajar Hidayat",
+        "category": "Pemrograman",
+        "year": 2023,
+        "stock": 4
+    },
+    {
+        "book_id": 20,
+        "title": "Jaringan Komputer Jilid 20",
+        "author": "Gina Putri",
+        "category": "Keamanan",
+        "year": 2026,
+        "stock": 1
+    }
+]

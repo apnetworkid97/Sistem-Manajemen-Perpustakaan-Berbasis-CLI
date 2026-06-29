@@ -1,0 +1,28 @@
+class BinarySearch:
+
+    @staticmethod
+    def search(data, target, key=lambda x: x):
+
+        low = 0
+
+        high = len(data) - 1
+
+        while low <= high:
+
+            mid = (low + high) // 2
+
+            value = key(data[mid])
+
+            if value == target:
+
+                return mid
+
+            elif value < target:
+
+                low = mid + 1
+
+            else:
+
+                high = mid - 1
+
+        return -1
